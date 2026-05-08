@@ -44,6 +44,7 @@ html {
 
   h1 {
     font: var(--title-lg);
+    color: var(--text-title);
   }
   
   h2 {
@@ -58,16 +59,27 @@ html {
     font: var(--title-xs);
   }
 
-  buttom {
+  .button {
     font-family: var(--ff-base);
     font-weight: 700;
     font-size: 0.875rem;
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 0.5rem;
   }
 
   a {
     font-family: var(--ff-base);
     font-weight: 500;
     font-size: 0.875rem;
+    text-decoration: none;
+    color: var(--text-title);
   }
 
+}
+
+
+
+section {
+  margin-inline: auto;
 }

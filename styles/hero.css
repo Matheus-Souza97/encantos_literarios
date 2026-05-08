@@ -1,0 +1,132 @@
+section.hero {
+  position: relative;
+  width: 100%;
+  height: 59.25rem;
+  overflow: hidden;
+  background: var(--shape-background);
+  z-index: 0;
+}
+
+section.hero .container-hero {
+  margin-inline: auto;
+  padding-inline: 10rem;
+  position: relative;
+  padding-top: 1px;
+  width: 90rem;
+  height: 54.25rem;
+  background: url(../assets/hero-background.png) no-repeat;
+  background-size: cover;
+  background-position: bottom;
+
+  animation: appear 3s forwards;
+
+}
+
+
+section.hero::after {
+  content: "";
+  position: absolute;
+
+  width: 100%;
+  height: 40rem;
+
+  
+  bottom: 0rem;
+
+  background: var(--pink-low);
+
+  filter: blur(500px);
+  opacity: 1;
+
+  z-index: -1;
+}
+
+section.hero {
+  display: inline-block;
+  & img[src*="logo"] {
+    width: 14.375rem;
+    height: 3.625rem;
+  }
+
+  & nav > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 3.5rem;
+
+    & a.button {
+      position: relative;
+      background-color: var(--pink-dark);
+      overflow: hidden;
+      
+    }
+
+    & a.button::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      overflow: hidden;
+
+      width: 0;
+      height: 0;
+
+      background-color: var(--pink-light);
+      opacity: .1;
+      
+      
+
+      border-radius: 50%;
+      transition: width 0.5s, height 0.5s;
+     
+      
+    }
+    & a.button:hover::after {
+      width: 100px;
+      height: 100px;
+      overflow: hidden;
+    }
+  }
+
+  & div:nth-child(2) {
+    display: block;
+    width: 41rem;
+    height: 12.5rem;
+    margin-top: 10.25rem;
+    margin-inline: auto;
+    z-index: 99;
+
+    & h1 {
+      display: block;
+      text-align: center;
+      width: 41rem;
+      height: 7rem;
+    }
+    & span {
+      display: block;
+      margin-top: 2rem;
+      margin-inline: auto;
+      width: 33.5rem;
+      height: 3.5rem;
+      text-align: center;
+      font: var(--body-lg);
+      color: var(--text-body);
+    }
+  }
+}
+
+@keyframes appear {
+  0% {
+      opacity: 0;
+    }
+
+  100% {
+    opacity: 1;
+  }
+}
+  
+ 
+  
+
