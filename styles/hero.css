@@ -23,7 +23,7 @@ section.hero .container-hero {
 }
 
 
-section.hero::after {
+section.hero::before {
   content: "";
   position: absolute;
 

@@ -78,8 +78,16 @@ html {
 
 }
 
-
+body {
+  background: var(--shape-background);
+}
 
 section {
   margin-inline: auto;
+}
+
+aside {
+  margin-inline: auto;
+  width: 90rem;
+  height: 99.125rem;
 }
