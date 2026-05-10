@@ -105,5 +105,11 @@ aside {
 section.price {
   margin-inline: auto;
   width: 90rem;
-  height: 77.125rem;
+  height: 70.125rem;
+}
+
+footer {
+  width: 90rem;
+  height: 25.9375rem;
+  margin-inline: auto;
 }

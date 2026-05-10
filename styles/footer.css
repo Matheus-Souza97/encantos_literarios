@@ -1,0 +1,9 @@
+.container-footer {
+  border: 1px solid red;
+  width: 90rem;
+  height: 25rem;
+  background-image: url(../assets/book-trace-background.png);
+  background-repeat: no-repeat;
+  background-position-x: -750px;
+  background-position-y: 100px;
+}
