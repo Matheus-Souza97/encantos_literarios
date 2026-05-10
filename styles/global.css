@@ -49,23 +49,33 @@ html {
   
   h2 {
     font: var(--title-md);
+    color: var(--text-title);
   }
   
   h3 {
     font: var(--title-sm);
+    color: var(--text-title);
   }
   
   h4 {
     font: var(--title-xs);
   }
 
-  .button {
+  h5 {
+    font: var(--body-xs);
+    color: var(--text-body);
+    height: 2rem;
+  }
+
+  button {
+    all:unset;
     font-family: var(--ff-base);
     font-weight: 700;
     font-size: 0.875rem;
     padding: 0.75rem 1.25rem;
     border: none;
     border-radius: 0.5rem;
+    color: var(--text-title);
   }
 
   a {
@@ -89,5 +99,11 @@ section {
 aside {
   margin-inline: auto;
   width: 90rem;
-  height: 99.125rem;
+  height: 80.125rem;
+}
+
+section.price {
+  margin-inline: auto;
+  width: 90rem;
+  height: 77.125rem;
 }

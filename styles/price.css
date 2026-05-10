@@ -1,0 +1,227 @@
+.title-price {
+  text-align: center;
+  width: 22.375rem;
+  height: 4.75rem;
+  margin-top: 12.125rem;
+  margin-inline: auto;
+  color: var(--text-title);
+  & h3 {
+    display: block;
+    flex-direction: row;
+  }
+}
+.price {
+  position: relative;
+}
+
+.price::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--blue-dark);
+  filter: blur(10000px);
+  opacity: .4;
+}
+
+.cards-container {
+  display: flex;
+  margin-top: 8.5rem;
+  margin-inline: auto;
+  width: 65.652rem;
+  height: 37.875rem;
+}
+
+.semestral {
+  position: relative;
+  margin-inline: auto;
+  width: 18rem;
+  height: 26rem;
+  background-color: var(--shape-hover);
+  border: 1px solid var(--blue-dark);
+  border-radius: 1.5rem;
+  z-index: 3;
+  transition: all .4s ease;
+
+  & img[src*="coelho"] {
+    position: absolute;
+    top: -50px;
+    left: 30px;
+  }
+}
+
+.semestral-info {
+    position: relative;
+    width: 14rem;
+    top: 0rem;
+    height: 7.375rem;
+    margin: 2rem 2rem;
+  & h2 {
+    position: absolute;
+    padding-top: 2.6875rem;
+    display: flex;
+    justify-content: center;
+  }
+  & h3 {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    font-size: 1.25rem;
+  }
+  & h4 {
+    position: absolute;
+    left: 0;
+    color: var(--pink-light);
+  }
+  #text-small {
+    position: absolute;
+    bottom: 0;
+  }
+
+}
+
+.card-info-contain {
+  position: absolute;
+  bottom: 5.75rem;
+  left: 1rem;
+  margin-inline: 1rem;
+  margin-top: 4.375rem;
+  & h5 {
+    display: flex;
+    align-items: center;  
+    line-height: 10px;  
+  }
+}
+
+.card-button-semestral {
+  display: flex;
+  position: absolute;
+  left: 2rem;
+  bottom: 1.75rem;
+  border-radius: .5rem;
+  width: 14rem;
+  height: 2.5rem;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--pink-dark);
+  appearance: none;
+  
+}
+.mensal {
+  position: relative;
+  left: 80px;
+  transform: rotate(-10deg);
+  & img[src*="img10"] {
+    position: absolute;
+    left: -30px;
+    top:-30px
+  }
+
+  & img[src*="img12"] {
+    position: absolute;
+    left: -30px;
+    top: 20px
+  }
+}
+
+.anual {
+  transform: rotate(10deg);
+  right: 80px;
+  & img[src*="img11"] {
+    position: absolute;
+    right: -50px;
+    bottom: -15px
+  }
+
+  & img[src*="img13"] {
+    position: absolute;
+    right: -10px;
+    bottom: -30px
+  }
+}
+
+/* separador */
+
+.mensal, .anual {
+  position: relative;
+  top: 60px;
+  width: 18rem;
+  height: 26rem;
+  background-color: var(--shape-hover);
+  border: 1px solid var(--blue-dark);
+  border-radius: 1.5rem;
+  transition: all .4s ease;
+}
+
+.mensal-info, .anual-info {
+    position: relative;
+    width: 14rem;
+    top: 0rem;
+    height: 7.375rem;
+    margin: 2rem 2rem;
+  & h2 {
+    position: absolute;
+    padding-top: 2.6875rem;
+    display: flex;
+    justify-content: center;
+  }
+  & h3 {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    font-size: 1.25rem;
+  }
+  & h4 {
+    position: absolute;
+    left: 0;
+    color: var(--pink-light);
+  }
+  #text-small {
+    position: absolute;
+    bottom: 0;
+  }
+
+}
+
+.card-info-contain {
+  position: absolute;
+  bottom: 5.75rem;
+  left: 1rem;
+  margin-inline: 1rem;
+  margin-top: 4.375rem;
+  & h5 {
+    display: flex;
+    align-items: center;    
+  }
+}
+
+.card-button {
+  display: flex;
+  position: absolute;
+  left: 2rem;
+  bottom: 1.75rem;
+  border-radius: .5rem;
+  width: 14rem;
+  height: 2.5rem;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--blue-dark);
+  appearance: none;
+  
+}
+.mensal:hover {
+  transform: scale(1.01) rotate(-10deg);
+  z-index: 4;
+  background-color: var(--shape-stroke);
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.7);
+}
+ .semestral:hover {
+  transform: scale(1.01);
+  background-color: var(--shape-stroke);
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.7);
+ }
+.anual:hover {
+  transform: scale(1.01) rotate(10deg);
+  z-index: 4;
+  background-color: var(--shape-stroke);
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.7);
+}
