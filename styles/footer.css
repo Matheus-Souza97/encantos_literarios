@@ -4,6 +4,26 @@
   height: 25rem;
   background-image: url(../assets/book-trace-background.png);
   background-repeat: no-repeat;
-  background-position-x: -750px;
+  background-position-x: -730px;
   background-position-y: 100px;
+}
+
+.contacts {
+  position: relative;
+  margin-top: 10.625rem;
+  margin-left: 10rem;
+  width: 16.5rem;
+  height: 8.16rem;
+}
+
+.separador {
+  margin-block: 0.75rem;
+  width: 16.5rem;
+  border: 1px solid var(--shape-stroke);
+}
+.social-links {
+  position: relative;
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
 }
