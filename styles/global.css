@@ -67,6 +67,11 @@ html {
     height: 2rem;
   }
 
+  h6 {
+    font: 700 1rem/1.4 var(--ff-base);
+    color: var(--text-title);
+  }
+
   button {
     all:unset;
     font-family: var(--ff-base);
@@ -113,3 +118,13 @@ footer {
   height: 25.9375rem;
   margin-inline: auto;
 }
+  .button {
+    all:unset;
+    font-family: var(--ff-base);
+    font-weight: 700;
+    font-size: 0.875rem;
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--text-title);
+  }

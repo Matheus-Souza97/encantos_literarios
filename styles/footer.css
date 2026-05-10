@@ -1,11 +1,12 @@
 .container-footer {
-  border: 1px solid red;
+  position: relative;
+  border: 1px solid transparent;
   width: 90rem;
   height: 25rem;
   background-image: url(../assets/book-trace-background.png);
   background-repeat: no-repeat;
   background-position-x: -730px;
-  background-position-y: 100px;
+  background-position-y: 80px;
 }
 
 .contacts {
@@ -14,6 +15,11 @@
   margin-left: 10rem;
   width: 16.5rem;
   height: 8.16rem;
+}
+
+.logo-footer {
+  display: flex;
+  justify-content: center;
 }
 
 .separador {
@@ -26,4 +32,36 @@
   margin-top: 1.5rem;
   display: flex;
   justify-content: space-between;
+  & img {
+    transition: all 0.3s ease;
+  }
 }
+
+.social-links img:hover {
+  filter: brightness(0) saturate(100%) invert(47%) sepia(48%)
+    saturate(637%) hue-rotate(160deg) brightness(92%) contrast(90%);
+}
+
+.container-links {
+  display: flex;
+  position: absolute;
+  right: 10rem;
+  bottom: 6.375rem;
+  justify-content: space-between;
+  width: 19.5rem;
+  height: 8.9375rem;
+}
+
+.links-wrapper {
+  display: inline-block;
+  gap: 3.5rem;
+}
+
+.links-footer {
+  display: block;
+  padding-block: 1rem;
+  transition: all 0.3s ease;
+}
+ .links-footer:hover {
+  color: var(--blue-light);
+ }
